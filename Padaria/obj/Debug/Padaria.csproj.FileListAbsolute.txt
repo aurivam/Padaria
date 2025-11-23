@@ -1,0 +1,16 @@
+C:\Users\PcAuri\source\repos\Padaria\Padaria\bin\Debug\Padaria.exe.config
+C:\Users\PcAuri\source\repos\Padaria\Padaria\bin\Debug\Padaria.exe
+C:\Users\PcAuri\source\repos\Padaria\Padaria\bin\Debug\Padaria.pdb
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.csproj.AssemblyReference.cache
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.frmsplash.resources
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.frmLogin.resources
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.Properties.Resources.resources
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.csproj.GenerateResource.cache
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.csproj.CoreCompileInputs.cache
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.exe
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.pdb
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.exe.config
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.frmMenuPrincipal.resources
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.frmCliente.resources
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.frmFornecedor.resources
+C:\Users\PcAuri\source\repos\Padaria\Padaria\obj\Debug\Padaria.frmProduto.resources
